@@ -1,0 +1,10 @@
+accelerate
+bitsandbytes
+datasets
+ipykernel
+jupyter
+peft
+torch
+transformers
+trl
+wandb

@@ -1,0 +1,812 @@
+category_a,category_b,support_docs,docs_a,docs_b,confidence_a_to_b,confidence_b_to_a,jaccard,lift
+Document Name,Parties,407,408,407,0.9975,1.0000,0.9975,1.0000
+Agreement Date,Parties,377,377,407,1.0000,0.9263,0.9263,1.0025
+Agreement Date,Document Name,377,377,408,1.0000,0.9240,0.9240,1.0000
+Document Name,Governing Law,354,408,354,0.8676,1.0000,0.8676,1.0000
+Governing Law,Parties,353,354,407,0.9972,0.8673,0.8652,0.9996
+Expiration Date,Parties,335,335,407,1.0000,0.8231,0.8231,1.0025
+Document Name,Expiration Date,335,408,335,0.8211,1.0000,0.8211,1.0000
+Agreement Date,Governing Law,333,377,354,0.8833,0.9407,0.8367,1.0180
+Effective Date,Parties,320,320,407,1.0000,0.7862,0.7862,1.0025
+Document Name,Effective Date,320,408,320,0.7843,1.0000,0.7843,1.0000
+Agreement Date,Expiration Date,313,377,335,0.8302,0.9343,0.7845,1.0112
+Expiration Date,Governing Law,312,335,354,0.9313,0.8814,0.8276,1.0734
+Anti-Assignment,Parties,302,302,407,1.0000,0.7420,0.7420,1.0025
+Anti-Assignment,Document Name,302,302,408,1.0000,0.7402,0.7402,1.0000
+Agreement Date,Effective Date,301,377,320,0.7984,0.9406,0.7601,1.0180
+Anti-Assignment,Governing Law,294,302,354,0.9735,0.8305,0.8122,1.1220
+Effective Date,Governing Law,294,320,354,0.9187,0.8305,0.7737,1.0589
+Effective Date,Expiration Date,285,320,335,0.8906,0.8507,0.7703,1.0847
+Agreement Date,Anti-Assignment,283,377,302,0.7507,0.9371,0.7146,1.0141
+Anti-Assignment,Expiration Date,280,302,335,0.9272,0.8358,0.7843,1.1292
+Anti-Assignment,Effective Date,258,302,320,0.8543,0.8063,0.7088,1.0892
+Cap on Liability,Parties,231,231,407,1.0000,0.5676,0.5676,1.0025
+Cap on Liability,Document Name,231,231,408,1.0000,0.5662,0.5662,1.0000
+Cap on Liability,Governing Law,226,231,354,0.9784,0.6384,0.6295,1.1276
+Agreement Date,Cap on Liability,214,377,231,0.5676,0.9264,0.5431,1.0026
+Cap on Liability,Expiration Date,213,231,335,0.9221,0.6358,0.6034,1.1230
+Anti-Assignment,Cap on Liability,206,302,231,0.6821,0.8918,0.6300,1.2048
+Cap on Liability,Effective Date,205,231,320,0.8874,0.6406,0.5925,1.1315
+License Grant,Parties,205,205,407,1.0000,0.5037,0.5037,1.0025
+Document Name,License Grant,205,408,205,0.5025,1.0000,0.5025,1.0000
+Governing Law,License Grant,197,354,205,0.5565,0.9610,0.5442,1.1076
+Agreement Date,License Grant,189,377,205,0.5013,0.9220,0.4809,0.9978
+Expiration Date,License Grant,188,335,205,0.5612,0.9171,0.5341,1.1169
+Anti-Assignment,License Grant,187,302,205,0.6192,0.9122,0.5844,1.2324
+Effective Date,License Grant,176,320,205,0.5500,0.8585,0.5043,1.0946
+Audit Rights,Parties,176,176,407,1.0000,0.4324,0.4324,1.0025
+Audit Rights,Document Name,176,176,408,1.0000,0.4314,0.4314,1.0000
+Audit Rights,Governing Law,173,176,354,0.9830,0.4887,0.4846,1.1329
+Anti-Assignment,Audit Rights,163,302,176,0.5397,0.9261,0.5175,1.2512
+Audit Rights,Expiration Date,163,176,335,0.9261,0.4866,0.4684,1.1280
+Agreement Date,Audit Rights,162,377,176,0.4297,0.9205,0.4143,0.9961
+Cap on Liability,License Grant,155,231,205,0.6710,0.7561,0.5516,1.3354
+Parties,Termination for Convenience,154,407,154,0.3784,1.0000,0.3784,1.0025
+Document Name,Termination for Convenience,154,408,154,0.3775,1.0000,0.3775,1.0000
+Parties,Post-Termination Services,153,407,153,0.3759,1.0000,0.3759,1.0025
+Document Name,Post-Termination Services,153,408,153,0.3750,1.0000,0.3750,1.0000
+Audit Rights,Effective Date,152,176,320,0.8636,0.4750,0.4419,1.1011
+Governing Law,Post-Termination Services,151,354,153,0.4266,0.9869,0.4242,1.1375
+Parties,Renewal Term,150,407,150,0.3686,1.0000,0.3686,1.0025
+Document Name,Renewal Term,150,408,150,0.3676,1.0000,0.3676,1.0000
+Governing Law,Termination for Convenience,147,354,154,0.4153,0.9545,0.4072,1.1002
+Exclusivity,Parties,147,147,407,1.0000,0.3612,0.3612,1.0025
+Document Name,Exclusivity,147,408,147,0.3603,1.0000,0.3603,1.0000
+Expiration Date,Renewal Term,146,335,150,0.4358,0.9733,0.4307,1.1854
+Audit Rights,Cap on Liability,143,176,231,0.8125,0.6190,0.5417,1.4351
+Expiration Date,Post-Termination Services,143,335,153,0.4269,0.9346,0.4145,1.1383
+Exclusivity,Governing Law,143,147,354,0.9728,0.4040,0.3994,1.1212
+Agreement Date,Post-Termination Services,143,377,153,0.3793,0.9346,0.3695,1.0115
+Agreement Date,Termination for Convenience,143,377,154,0.3793,0.9286,0.3686,1.0049
+Governing Law,Renewal Term,141,354,150,0.3983,0.9400,0.3884,1.0834
+Anti-Assignment,Post-Termination Services,140,302,153,0.4636,0.9150,0.4444,1.2362
+Expiration Date,Termination for Convenience,139,335,154,0.4149,0.9026,0.3971,1.0993
+Agreement Date,Renewal Term,139,377,150,0.3687,0.9267,0.3582,1.0029
+Agreement Date,Exclusivity,136,377,147,0.3607,0.9252,0.3505,1.0012
+Effective Date,Termination for Convenience,135,320,154,0.4219,0.8766,0.3982,1.1177
+Effective Date,Post-Termination Services,134,320,153,0.4188,0.8758,0.3953,1.1167
+Insurance,Parties,134,134,407,1.0000,0.3292,0.3292,1.0025
+Document Name,Insurance,134,408,134,0.3284,1.0000,0.3284,1.0000
+Minimum Commitment,Parties,133,133,407,1.0000,0.3268,0.3268,1.0025
+Document Name,Minimum Commitment,133,408,133,0.3260,1.0000,0.3260,1.0000
+Anti-Assignment,Termination for Convenience,131,302,154,0.4338,0.8506,0.4031,1.1492
+Governing Law,Insurance,131,354,134,0.3701,0.9776,0.3669,1.1267
+Parties,Revenue/Profit Sharing,131,407,131,0.3219,1.0000,0.3219,1.0025
+Document Name,Revenue/Profit Sharing,131,408,131,0.3211,1.0000,0.3211,1.0000
+Anti-Assignment,Renewal Term,130,302,150,0.4305,0.8667,0.4037,1.1709
+Effective Date,Renewal Term,130,320,150,0.4062,0.8667,0.3824,1.1050
+Exclusivity,Expiration Date,130,147,335,0.8844,0.3881,0.3693,1.0771
+Anti-Assignment,Exclusivity,128,302,147,0.4238,0.8707,0.3988,1.1764
+Governing Law,Minimum Commitment,126,354,133,0.3559,0.9474,0.3490,1.0919
+Agreement Date,Revenue/Profit Sharing,126,377,131,0.3342,0.9618,0.3298,1.0409
+Agreement Date,Insurance,125,377,134,0.3316,0.9328,0.3238,1.0095
+Anti-Assignment,Insurance,123,302,134,0.4073,0.9179,0.3930,1.2401
+Agreement Date,Minimum Commitment,123,377,133,0.3263,0.9248,0.3178,1.0009
+Expiration Date,Minimum Commitment,122,335,133,0.3642,0.9173,0.3526,1.1172
+Expiration Date,Insurance,122,335,134,0.3642,0.9104,0.3516,1.1088
+Governing Law,Revenue/Profit Sharing,121,354,131,0.3418,0.9237,0.3324,1.0646
+Effective Date,Exclusivity,121,320,147,0.3781,0.8231,0.3497,1.0495
+Audit Rights,License Grant,120,176,205,0.6818,0.5854,0.4598,1.3570
+Effective Date,Insurance,117,320,134,0.3656,0.8731,0.3472,1.1132
+Non-Transferable License,Parties,116,116,407,1.0000,0.2850,0.2850,1.0025
+Document Name,Non-Transferable License,116,408,116,0.2843,1.0000,0.2843,1.0000
+Anti-Assignment,Minimum Commitment,115,302,133,0.3808,0.8647,0.3594,1.1682
+Effective Date,Minimum Commitment,115,320,133,0.3594,0.8647,0.3402,1.1024
+Expiration Date,Revenue/Profit Sharing,115,335,131,0.3433,0.8779,0.3276,1.0692
+License Grant,Non-Transferable License,114,205,116,0.5561,0.9828,0.5507,1.9559
+Governing Law,Non-Transferable License,114,354,116,0.3220,0.9828,0.3202,1.1327
+License Grant,Post-Termination Services,113,205,153,0.5512,0.7386,0.4612,1.4699
+Exclusivity,License Grant,111,147,205,0.7551,0.5415,0.4606,1.5028
+Cap on Liability,Post-Termination Services,111,231,153,0.4805,0.7255,0.4066,1.2814
+Anti-Assignment,Non-Transferable License,110,302,116,0.3642,0.9483,0.3571,1.2811
+Expiration Date,Non-Transferable License,110,335,116,0.3284,0.9483,0.3226,1.1549
+Cap on Liability,Termination for Convenience,109,231,154,0.4719,0.7078,0.3949,1.2501
+Effective Date,Revenue/Profit Sharing,109,320,131,0.3406,0.8321,0.3187,1.0609
+Agreement Date,Non-Transferable License,108,377,116,0.2865,0.9310,0.2805,1.0076
+Cap on Liability,Renewal Term,106,231,150,0.4589,0.7067,0.3855,1.2481
+Anti-Assignment,Revenue/Profit Sharing,106,302,131,0.3510,0.8092,0.3242,1.0932
+Audit Rights,Post-Termination Services,105,176,153,0.5966,0.6863,0.4688,1.5909
+Cap on Liability,Minimum Commitment,105,231,133,0.4545,0.7895,0.4054,1.3944
+Cap on Liability,Exclusivity,101,231,147,0.4372,0.6871,0.3646,1.2135
+Effective Date,Non-Transferable License,101,320,116,0.3156,0.8707,0.3015,1.1101
+IP Ownership Assignment,Parties,101,101,407,1.0000,0.2482,0.2482,1.0025
+Document Name,IP Ownership Assignment,101,408,101,0.2475,1.0000,0.2475,1.0000
+Cap on Liability,Insurance,99,231,134,0.4286,0.7388,0.3722,1.3049
+Cap on Liability,Uncapped Liability,98,231,98,0.4242,1.0000,0.4242,1.7662
+Governing Law,IP Ownership Assignment,98,354,101,0.2768,0.9703,0.2745,1.1183
+Parties,Uncapped Liability,98,407,98,0.2408,1.0000,0.2408,1.0025
+Document Name,Uncapped Liability,98,408,98,0.2402,1.0000,0.2402,1.0000
+Cap on Liability,Non-Transferable License,96,231,116,0.4156,0.8276,0.3825,1.4617
+Anti-Assignment,Uncapped Liability,96,302,98,0.3179,0.9796,0.3158,1.3234
+Governing Law,Uncapped Liability,96,354,98,0.2712,0.9796,0.2697,1.1290
+Non-Compete,Parties,96,96,407,1.0000,0.2359,0.2359,1.0025
+Document Name,Non-Compete,96,408,96,0.2353,1.0000,0.2353,1.0000
+Effective Date,Uncapped Liability,95,320,98,0.2969,0.9694,0.2941,1.2360
+Expiration Date,Uncapped Liability,95,335,98,0.2836,0.9694,0.2811,1.1806
+Change of Control,Parties,95,95,407,1.0000,0.2334,0.2334,1.0025
+Notice Period to Terminate Renewal,Parties,95,95,407,1.0000,0.2334,0.2334,1.0025
+Change of Control,Document Name,95,95,408,1.0000,0.2328,0.2328,1.0000
+Document Name,Notice Period to Terminate Renewal,95,408,95,0.2328,1.0000,0.2328,1.0000
+Notice Period to Terminate Renewal,Renewal Term,94,95,150,0.9895,0.6267,0.6225,2.6914
+Anti-Assignment,Change of Control,94,302,95,0.3113,0.9895,0.3102,1.3368
+Change of Control,Governing Law,94,95,354,0.9895,0.2655,0.2648,1.1404
+Expiration Date,Notice Period to Terminate Renewal,93,335,95,0.2776,0.9789,0.2760,1.1923
+Agreement Date,IP Ownership Assignment,93,377,101,0.2467,0.9208,0.2416,0.9965
+License Grant,Revenue/Profit Sharing,92,205,131,0.4488,0.7023,0.3770,1.3977
+Anti-Assignment,IP Ownership Assignment,92,302,101,0.3046,0.9109,0.2958,1.2306
+License Grant,Renewal Term,92,205,150,0.4488,0.6133,0.3498,1.2207
+Agreement Date,Uncapped Liability,92,377,98,0.2440,0.9388,0.2402,1.0160
+License Grant,Minimum Commitment,91,205,133,0.4439,0.6842,0.3684,1.3617
+Governing Law,Notice Period to Terminate Renewal,91,354,95,0.2571,0.9579,0.2542,1.1040
+Expiration Date,IP Ownership Assignment,91,335,101,0.2716,0.9010,0.2638,1.0973
+Governing Law,Non-Compete,91,354,96,0.2571,0.9479,0.2535,1.0925
+Audit Rights,Insurance,90,176,134,0.5114,0.6716,0.4091,1.5570
+Expiration Date,Non-Compete,90,335,96,0.2687,0.9375,0.2639,1.1418
+Agreement Date,Notice Period to Terminate Renewal,90,377,95,0.2387,0.9474,0.2356,1.0253
+Agreement Date,Non-Compete,90,377,96,0.2387,0.9375,0.2350,1.0146
+Effective Date,IP Ownership Assignment,89,320,101,0.2781,0.8812,0.2681,1.1235
+Audit Rights,Minimum Commitment,88,176,133,0.5000,0.6617,0.3982,1.5338
+Anti-Assignment,Non-Compete,88,302,96,0.2914,0.9167,0.2839,1.2384
+Audit Rights,Revenue/Profit Sharing,87,176,131,0.4943,0.6641,0.3955,1.5396
+Audit Rights,Exclusivity,87,176,147,0.4943,0.5918,0.3686,1.3720
+Audit Rights,Renewal Term,87,176,150,0.4943,0.5800,0.3640,1.3445
+Change of Control,Expiration Date,87,95,335,0.9158,0.2597,0.2536,1.1153
+Cap on Liability,Revenue/Profit Sharing,86,231,131,0.3723,0.6565,0.3116,1.1595
+Agreement Date,Change of Control,86,377,95,0.2281,0.9053,0.2228,0.9797
+Anti-Assignment,Notice Period to Terminate Renewal,85,302,95,0.2815,0.8947,0.2724,1.2088
+Insurance,Post-Termination Services,84,134,153,0.6269,0.5490,0.4138,1.6716
+Insurance,License Grant,84,134,205,0.6269,0.4098,0.3294,1.2476
+Effective Date,Notice Period to Terminate Renewal,83,320,95,0.2594,0.8737,0.2500,1.1139
+License Grant,Termination for Convenience,83,205,154,0.4049,0.5390,0.3007,1.0727
+Change of Control,Effective Date,82,95,320,0.8632,0.2562,0.2462,1.1005
+License Grant,Uncapped Liability,81,205,98,0.3951,0.8265,0.3649,1.6450
+Effective Date,Non-Compete,80,320,96,0.2500,0.8333,0.2381,1.0625
+Audit Rights,Termination for Convenience,79,176,154,0.4489,0.5130,0.3147,1.1892
+Exclusivity,Post-Termination Services,78,147,153,0.5306,0.5098,0.3514,1.4150
+Cap on Liability,Change of Control,77,231,95,0.3333,0.8105,0.3092,1.4316
+IP Ownership Assignment,License Grant,76,101,205,0.7525,0.3707,0.3304,1.4976
+Covenant Not to Sue,Parties,76,76,407,1.0000,0.1867,0.1867,1.0025
+Covenant Not to Sue,Document Name,76,76,408,1.0000,0.1863,0.1863,1.0000
+Covenant Not to Sue,Governing Law,75,76,354,0.9868,0.2119,0.2113,1.1374
+Exclusivity,Minimum Commitment,72,147,133,0.4898,0.5414,0.3462,1.5025
+Minimum Commitment,Post-Termination Services,72,133,153,0.5414,0.4706,0.3364,1.4436
+Post-Termination Services,Renewal Term,72,153,150,0.4706,0.4800,0.3117,1.2800
+License Grant,Non-Compete,71,205,96,0.3463,0.7396,0.3087,1.4720
+Post-Termination Services,Termination for Convenience,71,153,154,0.4641,0.4610,0.3008,1.2294
+Agreement Date,Covenant Not to Sue,71,377,76,0.1883,0.9342,0.1859,1.0110
+Post-Termination Services,Revenue/Profit Sharing,70,153,131,0.4575,0.5344,0.3271,1.4249
+Covenant Not to Sue,Expiration Date,70,76,335,0.9211,0.2090,0.2053,1.1218
+Audit Rights,Uncapped Liability,69,176,98,0.3920,0.7041,0.3366,1.6322
+Change of Control,License Grant,69,95,205,0.7263,0.3366,0.2987,1.4455
+Renewal Term,Revenue/Profit Sharing,69,150,131,0.4600,0.5267,0.3255,1.4327
+Exclusivity,Insurance,69,147,134,0.4694,0.5149,0.3255,1.4292
+Insurance,Termination for Convenience,69,134,154,0.5149,0.4481,0.3151,1.3642
+Cap on Liability,Notice Period to Terminate Renewal,69,231,95,0.2987,0.7263,0.2685,1.2828
+Exclusivity,Renewal Term,69,147,150,0.4694,0.4600,0.3026,1.2767
+Cap on Liability,IP Ownership Assignment,69,231,101,0.2987,0.6832,0.2624,1.2066
+Exclusivity,Revenue/Profit Sharing,68,147,131,0.4626,0.5191,0.3238,1.4407
+Minimum Commitment,Renewal Term,68,133,150,0.5113,0.4533,0.3163,1.3907
+Audit Rights,Non-Transferable License,68,176,116,0.3864,0.5862,0.3036,1.3589
+Parties,Rofr/Rofo/Rofn,68,407,68,0.1671,1.0000,0.1671,1.0025
+Document Name,Rofr/Rofo/Rofn,68,408,68,0.1667,1.0000,0.1667,1.0000
+Audit Rights,Change of Control,67,176,95,0.3807,0.7053,0.3284,1.6349
+Insurance,Minimum Commitment,67,134,133,0.5000,0.5038,0.3350,1.5338
+Cap on Liability,Non-Compete,67,231,96,0.2900,0.6979,0.2577,1.2327
+Anti-Assignment,Covenant Not to Sue,67,302,76,0.2219,0.8816,0.2154,1.1910
+Governing Law,Rofr/Rofo/Rofn,66,354,68,0.1864,0.9706,0.1854,1.1186
+Agreement Date,Rofr/Rofo/Rofn,66,377,68,0.1751,0.9706,0.1741,1.0504
+Non-Transferable License,Post-Termination Services,65,116,153,0.5603,0.4248,0.3186,1.4943
+Anti-Assignment,Rofr/Rofo/Rofn,65,302,68,0.2152,0.9559,0.2131,1.2914
+Parties,Volume Restriction,65,407,65,0.1597,1.0000,0.1597,1.0025
+Parties,Warranty Duration,65,407,65,0.1597,1.0000,0.1597,1.0025
+Document Name,Volume Restriction,65,408,65,0.1593,1.0000,0.1593,1.0000
+Document Name,Warranty Duration,65,408,65,0.1593,1.0000,0.1593,1.0000
+Audit Rights,Non-Compete,64,176,96,0.3636,0.6667,0.3077,1.5455
+Expiration Date,Warranty Duration,63,335,65,0.1881,0.9692,0.1869,1.1804
+Governing Law,Volume Restriction,63,354,65,0.1780,0.9692,0.1770,1.1171
+Governing Law,Warranty Duration,63,354,65,0.1780,0.9692,0.1770,1.1171
+Covenant Not to Sue,Effective Date,63,76,320,0.8289,0.1969,0.1892,1.0569
+Exclusivity,Non-Transferable License,62,147,116,0.4218,0.5345,0.3085,1.4835
+Expiration Date,Volume Restriction,62,335,65,0.1851,0.9538,0.1834,1.1617
+Expiration Date,Rofr/Rofo/Rofn,62,335,68,0.1851,0.9118,0.1818,1.1104
+Renewal Term,Termination for Convenience,62,150,154,0.4133,0.4026,0.2562,1.0951
+Agreement Date,Volume Restriction,62,377,65,0.1645,0.9538,0.1632,1.0323
+IP Ownership Assignment,Post-Termination Services,60,101,153,0.5941,0.3922,0.3093,1.5842
+Covenant Not to Sue,License Grant,60,76,205,0.7895,0.2927,0.2715,1.5712
+Anti-Assignment,Volume Restriction,60,302,65,0.1987,0.9231,0.1954,1.2471
+Effective Date,Volume Restriction,60,320,65,0.1875,0.9231,0.1846,1.1769
+Competitive Restriction Exception,Parties,60,60,407,1.0000,0.1474,0.1474,1.0025
+Competitive Restriction Exception,Document Name,60,60,408,1.0000,0.1471,0.1471,1.0000
+Non-Compete,Revenue/Profit Sharing,59,96,131,0.6146,0.4504,0.3512,1.9141
+Non-Compete,Post-Termination Services,59,96,153,0.6146,0.3856,0.3105,1.6389
+Audit Rights,IP Ownership Assignment,59,176,101,0.3352,0.5842,0.2706,1.3542
+Anti-Assignment,Warranty Duration,59,302,65,0.1954,0.9077,0.1916,1.2263
+Competitive Restriction Exception,Governing Law,59,60,354,0.9833,0.1667,0.1662,1.1333
+Agreement Date,Warranty Duration,58,377,65,0.1538,0.8923,0.1510,0.9657
+Cap on Liability,Warranty Duration,57,231,65,0.2468,0.8769,0.2385,1.5489
+Audit Rights,Notice Period to Terminate Renewal,57,176,95,0.3239,0.6000,0.2664,1.3909
+Anti-Assignment,Irrevocable or Perpetual License,57,302,57,0.1887,1.0000,0.1887,1.3510
+Non-Transferable License,Renewal Term,57,116,150,0.4914,0.3800,0.2727,1.3366
+Minimum Commitment,Revenue/Profit Sharing,57,133,131,0.4286,0.4351,0.2754,1.3348
+Competitive Restriction Exception,Effective Date,57,60,320,0.9500,0.1781,0.1765,1.2112
+Competitive Restriction Exception,Expiration Date,57,60,335,0.9500,0.1701,0.1686,1.1570
+Governing Law,Irrevocable or Perpetual License,57,354,57,0.1610,1.0000,0.1610,1.1525
+Irrevocable or Perpetual License,Parties,57,57,407,1.0000,0.1400,0.1400,1.0025
+Document Name,Irrevocable or Perpetual License,57,408,57,0.1397,1.0000,0.1397,1.0000
+Irrevocable or Perpetual License,License Grant,56,57,205,0.9825,0.2732,0.2718,1.9553
+Effective Date,Warranty Duration,56,320,65,0.1750,0.8615,0.1702,1.0985
+Agreement Date,Competitive Restriction Exception,56,377,60,0.1485,0.9333,0.1470,1.0101
+Non-Transferable License,Uncapped Liability,55,116,98,0.4741,0.5612,0.3459,1.9740
+Change of Control,Post-Termination Services,55,95,153,0.5789,0.3595,0.2850,1.5439
+Anti-Assignment,Competitive Restriction Exception,55,302,60,0.1821,0.9167,0.1792,1.2384
+License Grant,Notice Period to Terminate Renewal,55,205,95,0.2683,0.5789,0.2245,1.1522
+Insurance,Renewal Term,54,134,150,0.4030,0.3600,0.2348,1.0961
+Effective Date,Rofr/Rofo/Rofn,54,320,68,0.1688,0.7941,0.1617,1.0125
+Exclusivity,Non-Compete,53,147,96,0.3605,0.5521,0.2789,1.5323
+Expiration Date,Irrevocable or Perpetual License,53,335,57,0.1582,0.9298,0.1563,1.1324
+Agreement Date,Irrevocable or Perpetual License,53,377,57,0.1406,0.9298,0.1391,1.0063
+Cap on Liability,Covenant Not to Sue,52,231,76,0.2251,0.6842,0.2039,1.2085
+Effective Date,Irrevocable or Perpetual License,52,320,57,0.1625,0.9123,0.1600,1.1632
+Renewal Term,Uncapped Liability,51,150,98,0.3400,0.5204,0.2589,1.4155
+Exclusivity,IP Ownership Assignment,51,147,101,0.3469,0.5050,0.2589,1.4015
+Insurance,Revenue/Profit Sharing,51,134,131,0.3806,0.3893,0.2383,1.1854
+Non-Transferable License,Termination for Convenience,51,116,154,0.4397,0.3312,0.2329,1.1648
+Minimum Commitment,Uncapped Liability,50,133,98,0.3759,0.5102,0.2762,1.5651
+Cap on Liability,Irrevocable or Perpetual License,50,231,57,0.2165,0.8772,0.2101,1.5493
+Notice Period to Terminate Renewal,Post-Termination Services,50,95,153,0.5263,0.3268,0.2525,1.4035
+Non-Transferable License,Revenue/Profit Sharing,50,116,131,0.4310,0.3817,0.2538,1.3425
+Minimum Commitment,Termination for Convenience,50,133,154,0.3759,0.3247,0.2110,0.9960
+Change of Control,Revenue/Profit Sharing,49,95,131,0.5158,0.3740,0.2768,1.6064
+Change of Control,Exclusivity,49,95,147,0.5158,0.3333,0.2539,1.4316
+Post-Termination Services,Uncapped Liability,49,153,98,0.3203,0.5000,0.2426,1.3333
+Minimum Commitment,Non-Transferable License,49,133,116,0.3684,0.4224,0.2450,1.2958
+No-Solicit of Employees,Parties,49,49,407,1.0000,0.1204,0.1204,1.0025
+Document Name,No-Solicit of Employees,49,408,49,0.1201,1.0000,0.1201,1.0000
+License Grant,Rofr/Rofo/Rofn,48,205,68,0.2341,0.7059,0.2133,1.4049
+Non-Compete,Renewal Term,48,96,150,0.5000,0.3200,0.2424,1.3600
+Cap on Liability,Rofr/Rofo/Rofn,48,231,68,0.2078,0.7059,0.1912,1.2468
+Audit Rights,Warranty Duration,47,176,65,0.2670,0.7231,0.2423,1.6762
+License Grant,Volume Restriction,47,205,65,0.2293,0.7231,0.2108,1.4391
+Cap on Liability,Volume Restriction,47,231,65,0.2035,0.7231,0.1888,1.2771
+IP Ownership Assignment,Termination for Convenience,47,101,154,0.4653,0.3052,0.2260,1.2329
+Affiliate License-Licensee,Governing Law,47,47,354,1.0000,0.1328,0.1328,1.1525
+Affiliate License-Licensee,Parties,47,47,407,1.0000,0.1155,0.1155,1.0025
+Liquidated Damages,Parties,47,47,407,1.0000,0.1155,0.1155,1.0025
+Affiliate License-Licensee,Document Name,47,47,408,1.0000,0.1152,0.1152,1.0000
+Document Name,Liquidated Damages,47,408,47,0.1152,1.0000,0.1152,1.0000
+Exclusivity,Termination for Convenience,47,147,154,0.3197,0.3052,0.1850,0.8471
+Affiliate License-Licensee,License Grant,46,47,205,0.9787,0.2244,0.2233,1.9479
+Non-Compete,Non-Transferable License,46,96,116,0.4792,0.3966,0.2771,1.6853
+IP Ownership Assignment,Non-Transferable License,46,101,116,0.4554,0.3966,0.2690,1.6019
+Insurance,Uncapped Liability,46,134,98,0.3433,0.4694,0.2473,1.4292
+Expiration Date,No-Solicit of Employees,46,335,49,0.1373,0.9388,0.1361,1.1433
+Revenue/Profit Sharing,Termination for Convenience,46,131,154,0.3511,0.2987,0.1925,0.9303
+Change of Control,IP Ownership Assignment,45,95,101,0.4737,0.4455,0.2980,1.9135
+Change of Control,Non-Transferable License,45,95,116,0.4737,0.3879,0.2711,1.6661
+Competitive Restriction Exception,License Grant,45,60,205,0.7500,0.2195,0.2045,1.4927
+License Grant,Warranty Duration,45,205,65,0.2195,0.6923,0.2000,1.3779
+IP Ownership Assignment,Insurance,45,101,134,0.4455,0.3358,0.2368,1.3566
+Expiration Date,Liquidated Damages,45,335,47,0.1343,0.9574,0.1335,1.1661
+Agreement Date,No-Solicit of Employees,45,377,49,0.1194,0.9184,0.1181,0.9939
+Competitive Restriction Exception,Exclusivity,44,60,147,0.7333,0.2993,0.2699,2.0354
+Change of Control,Insurance,44,95,134,0.4632,0.3284,0.2378,1.4102
+Cap on Liability,Competitive Restriction Exception,44,231,60,0.1905,0.7333,0.1781,1.2952
+Insurance,Non-Transferable License,44,134,116,0.3284,0.3793,0.2136,1.1549
+Governing Law,No-Solicit of Employees,44,354,49,0.1243,0.8980,0.1226,1.0349
+Agreement Date,Liquidated Damages,44,377,47,0.1167,0.9362,0.1158,1.0131
+Renewal Term,Warranty Duration,43,150,65,0.2867,0.6615,0.2500,1.7994
+Covenant Not to Sue,Post-Termination Services,43,76,153,0.5658,0.2810,0.2312,1.5088
+Audit Rights,Rofr/Rofo/Rofn,43,176,68,0.2443,0.6324,0.2139,1.4659
+Minimum Commitment,Notice Period to Terminate Renewal,43,133,95,0.3233,0.4526,0.2324,1.3885
+Minimum Commitment,Non-Compete,43,133,96,0.3233,0.4479,0.2312,1.3741
+IP Ownership Assignment,Revenue/Profit Sharing,43,101,131,0.4257,0.3282,0.2275,1.3260
+Affiliate License-Licensee,Anti-Assignment,43,47,302,0.9149,0.1424,0.1405,1.2360
+Change of Control,Renewal Term,43,95,150,0.4526,0.2867,0.2129,1.2312
+Exclusivity,Uncapped Liability,43,147,98,0.2925,0.4388,0.2129,1.2178
+Anti-Assignment,No-Solicit of Employees,43,302,49,0.1424,0.8776,0.1396,1.1856
+Termination for Convenience,Uncapped Liability,43,154,98,0.2792,0.4388,0.2057,1.1625
+Governing Law,Liquidated Damages,43,354,47,0.1215,0.9149,0.1201,1.0545
+Covenant Not to Sue,Non-Transferable License,42,76,116,0.5526,0.3621,0.2800,1.9437
+Exclusivity,Rofr/Rofo/Rofn,42,147,68,0.2857,0.6176,0.2428,1.7143
+Covenant Not to Sue,Exclusivity,42,76,147,0.5526,0.2857,0.2320,1.5338
+Exclusivity,Notice Period to Terminate Renewal,42,147,95,0.2857,0.4421,0.2100,1.2271
+Anti-Assignment,Liquidated Damages,42,302,47,0.1391,0.8936,0.1368,1.2073
+Non-Compete,Termination for Convenience,42,96,154,0.4375,0.2727,0.2019,1.1591
+Affiliate License-Licensee,Effective Date,42,47,320,0.8936,0.1313,0.1292,1.1394
+Effective Date,Liquidated Damages,42,320,47,0.1313,0.8936,0.1292,1.1394
+Affiliate License-Licensee,Agreement Date,42,47,377,0.8936,0.1114,0.1099,0.9671
+Notice Period to Terminate Renewal,Revenue/Profit Sharing,41,95,131,0.4316,0.3130,0.2216,1.3442
+Insurance,Non-Compete,41,134,96,0.3060,0.4271,0.2169,1.3004
+Change of Control,Termination for Convenience,41,95,154,0.4316,0.2662,0.1971,1.1434
+Affiliate License-Licensee,Expiration Date,41,47,335,0.8723,0.1224,0.1202,1.0624
+Notice Period to Terminate Renewal,Termination for Convenience,40,95,154,0.4211,0.2597,0.1914,1.1155
+Effective Date,No-Solicit of Employees,40,320,49,0.1250,0.8163,0.1216,1.0408
+Irrevocable or Perpetual License,Non-Transferable License,39,57,116,0.6842,0.3362,0.2910,2.4065
+Minimum Commitment,Volume Restriction,39,133,65,0.2932,0.6000,0.2453,1.8406
+IP Ownership Assignment,Non-Compete,39,101,96,0.3861,0.4062,0.2468,1.6411
+Post-Termination Services,Rofr/Rofo/Rofn,39,153,68,0.2549,0.5735,0.2143,1.5294
+Audit Rights,Competitive Restriction Exception,39,176,60,0.2216,0.6500,0.1980,1.5068
+Insurance,Notice Period to Terminate Renewal,39,134,95,0.2910,0.4105,0.2053,1.2500
+Audit Rights,Covenant Not to Sue,39,176,76,0.2216,0.5132,0.1831,1.1896
+IP Ownership Assignment,Minimum Commitment,39,101,133,0.3861,0.2932,0.2000,1.1845
+Governing Law,Joint IP Ownership,39,354,39,0.1102,1.0000,0.1102,1.1525
+Joint IP Ownership,Parties,39,39,407,1.0000,0.0958,0.0958,1.0025
+Document Name,Joint IP Ownership,39,408,39,0.0956,1.0000,0.0956,1.0000
+Insurance,Rofr/Rofo/Rofn,38,134,68,0.2836,0.5588,0.2317,1.7015
+Anti-Assignment,Joint IP Ownership,38,302,39,0.1258,0.9744,0.1254,1.3164
+Revenue/Profit Sharing,Uncapped Liability,38,131,98,0.2901,0.3878,0.1990,1.2077
+IP Ownership Assignment,Irrevocable or Perpetual License,37,101,57,0.3663,0.6491,0.3058,2.6222
+Covenant Not to Sue,IP Ownership Assignment,37,76,101,0.4868,0.3663,0.2643,1.9666
+Joint IP Ownership,License Grant,37,39,205,0.9487,0.1805,0.1787,1.8882
+Change of Control,Non-Compete,37,95,96,0.3895,0.3854,0.2403,1.6553
+Exclusivity,Volume Restriction,37,147,65,0.2517,0.5692,0.2114,1.5799
+Post-Termination Services,Volume Restriction,37,153,65,0.2418,0.5692,0.2044,1.5179
+Audit Rights,Volume Restriction,37,176,65,0.2102,0.5692,0.1814,1.3196
+Minimum Commitment,Warranty Duration,36,133,65,0.2707,0.5538,0.2222,1.6990
+Insurance,Warranty Duration,36,134,65,0.2687,0.5538,0.2209,1.6863
+Revenue/Profit Sharing,Rofr/Rofo/Rofn,36,131,68,0.2748,0.5294,0.2209,1.6489
+Cap on Liability,Joint IP Ownership,36,231,39,0.1558,0.9231,0.1538,1.6304
+Post-Termination Services,Warranty Duration,36,153,65,0.2353,0.5538,0.1978,1.4769
+Termination for Convenience,Warranty Duration,36,154,65,0.2338,0.5538,0.1967,1.4673
+Audit Rights,Irrevocable or Perpetual License,36,176,57,0.2045,0.6316,0.1827,1.4641
+Affiliate License-Licensee,Cap on Liability,36,47,231,0.7660,0.1558,0.1488,1.3529
+Cap on Liability,Liquidated Damages,36,231,47,0.1558,0.7660,0.1488,1.3529
+Effective Date,Joint IP Ownership,36,320,39,0.1125,0.9231,0.1115,1.1769
+Change of Control,Minimum Commitment,36,95,133,0.3789,0.2707,0.1875,1.1625
+Expiration Date,Joint IP Ownership,36,335,39,0.1075,0.9231,0.1065,1.1242
+Agreement Date,Joint IP Ownership,36,377,39,0.0955,0.9231,0.0947,0.9990
+IP Ownership Assignment,Renewal Term,36,101,150,0.3564,0.2400,0.1674,0.9695
+Affiliate License-Licensee,Non-Transferable License,35,47,116,0.7447,0.3017,0.2734,2.6192
+Competitive Restriction Exception,Non-Compete,35,60,96,0.5833,0.3646,0.2893,2.4792
+Competitive Restriction Exception,Post-Termination Services,35,60,153,0.5833,0.2288,0.1966,1.5556
+Change of Control,Uncapped Liability,35,95,98,0.3684,0.3571,0.2215,1.5338
+Non-Compete,Uncapped Liability,35,96,98,0.3646,0.3571,0.2201,1.5179
+IP Ownership Assignment,Uncapped Liability,35,101,98,0.3465,0.3571,0.2134,1.4427
+Covenant Not to Sue,Minimum Commitment,35,76,133,0.4605,0.2632,0.2011,1.4127
+Covenant Not to Sue,Non-Compete,34,76,96,0.4474,0.3542,0.2464,1.9013
+Non-Transferable License,Notice Period to Terminate Renewal,34,116,95,0.2931,0.3579,0.1921,1.2588
+No-Solicit of Employees,Termination for Convenience,33,49,154,0.6735,0.2143,0.1941,1.7843
+Irrevocable or Perpetual License,Post-Termination Services,33,57,153,0.5789,0.2157,0.1864,1.5439
+Irrevocable or Perpetual License,Termination for Convenience,33,57,154,0.5789,0.2143,0.1854,1.5338
+Minimum Commitment,Rofr/Rofo/Rofn,33,133,68,0.2481,0.4853,0.1964,1.4887
+Notice Period to Terminate Renewal,Uncapped Liability,33,95,98,0.3474,0.3367,0.2062,1.4462
+Renewal Term,Volume Restriction,33,150,65,0.2200,0.5077,0.1813,1.3809
+Covenant Not to Sue,Renewal Term,33,76,150,0.4342,0.2200,0.1710,1.1811
+Audit Rights,Joint IP Ownership,32,176,39,0.1818,0.8205,0.1749,1.9021
+Non-Compete,Rofr/Rofo/Rofn,31,96,68,0.3229,0.4559,0.2331,1.9375
+Non-Transferable License,Rofr/Rofo/Rofn,31,116,68,0.2672,0.4559,0.2026,1.6034
+Competitive Restriction Exception,Minimum Commitment,31,60,133,0.5167,0.2331,0.1914,1.5850
+Insurance,Volume Restriction,31,134,65,0.2313,0.4769,0.1845,1.4521
+Covenant Not to Sue,Revenue/Profit Sharing,31,76,131,0.4079,0.2366,0.1761,1.2704
+Non-Disparagement,Parties,31,31,407,1.0000,0.0762,0.0762,1.0025
+Document Name,Non-Disparagement,31,408,31,0.0760,1.0000,0.0760,1.0000
+Notice Period to Terminate Renewal,Warranty Duration,30,95,65,0.3158,0.4615,0.2308,1.9822
+Audit Rights,Liquidated Damages,30,176,47,0.1705,0.6383,0.1554,1.4797
+Exclusivity,Warranty Duration,30,147,65,0.2041,0.4615,0.1648,1.2810
+Covenant Not to Sue,Insurance,30,76,134,0.3947,0.2239,0.1667,1.2019
+Governing Law,Non-Disparagement,30,354,31,0.0847,0.9677,0.0845,1.1154
+Joint IP Ownership,Revenue/Profit Sharing,29,39,131,0.7436,0.2214,0.2057,2.3159
+Change of Control,Covenant Not to Sue,29,95,76,0.3053,0.3816,0.2042,1.6388
+Competitive Restriction Exception,Revenue/Profit Sharing,29,60,131,0.4833,0.2214,0.1790,1.5053
+Rofr/Rofo/Rofn,Termination for Convenience,29,68,154,0.4265,0.1883,0.1503,1.1299
+Agreement Date,Non-Disparagement,29,377,31,0.0769,0.9355,0.0765,1.0124
+Affiliate License-Licensee,IP Ownership Assignment,28,47,101,0.5957,0.2772,0.2333,2.4066
+Irrevocable or Perpetual License,Uncapped Liability,28,57,98,0.4912,0.2857,0.2205,2.0451
+IP Ownership Assignment,Rofr/Rofo/Rofn,28,101,68,0.2772,0.4118,0.1986,1.6634
+Competitive Restriction Exception,Non-Transferable License,28,60,116,0.4667,0.2414,0.1892,1.6414
+Affiliate License-Licensee,Post-Termination Services,28,47,153,0.5957,0.1830,0.1628,1.5887
+Liquidated Damages,Post-Termination Services,28,47,153,0.5957,0.1830,0.1628,1.5887
+No-Solicit of Employees,Renewal Term,28,49,150,0.5714,0.1867,0.1637,1.5543
+No-Solicit of Employees,Post-Termination Services,28,49,153,0.5714,0.1830,0.1609,1.5238
+Non-Transferable License,Volume Restriction,28,116,65,0.2414,0.4308,0.1830,1.5151
+Insurance,Irrevocable or Perpetual License,28,134,57,0.2090,0.4912,0.1718,1.4957
+Competitive Restriction Exception,Insurance,28,60,134,0.4667,0.2090,0.1687,1.4209
+Affiliate License-Licensee,Audit Rights,28,47,176,0.5957,0.1591,0.1436,1.3810
+Exclusivity,Irrevocable or Perpetual License,28,147,57,0.1905,0.4912,0.1591,1.3634
+Revenue/Profit Sharing,Volume Restriction,28,131,65,0.2137,0.4308,0.1667,1.3416
+Change of Control,Notice Period to Terminate Renewal,28,95,95,0.2947,0.2947,0.1728,1.2658
+Renewal Term,Rofr/Rofo/Rofn,28,150,68,0.1867,0.4118,0.1474,1.1200
+Affiliate License-Licensee,Irrevocable or Perpetual License,27,47,57,0.5745,0.4737,0.3506,4.1120
+Joint IP Ownership,Post-Termination Services,27,39,153,0.6923,0.1765,0.1636,1.8462
+Competitive Restriction Exception,IP Ownership Assignment,27,60,101,0.4500,0.2673,0.2015,1.8178
+Competitive Restriction Exception,Renewal Term,27,60,150,0.4500,0.1800,0.1475,1.2240
+Anti-Assignment,Non-Disparagement,27,302,31,0.0894,0.8710,0.0882,1.1767
+License Grant,Liquidated Damages,27,205,47,0.1317,0.5745,0.1200,1.1433
+Expiration Date,Non-Disparagement,27,335,31,0.0806,0.8710,0.0796,1.0608
+No-Solicit of Customers,Parties,27,27,407,1.0000,0.0663,0.0663,1.0025
+Document Name,No-Solicit of Customers,27,408,27,0.0662,1.0000,0.0662,1.0000
+Cap on Liability,No-Solicit of Employees,27,231,49,0.1169,0.5510,0.1067,0.9732
+IP Ownership Assignment,Joint IP Ownership,26,101,39,0.2574,0.6667,0.2281,2.6931
+Change of Control,Competitive Restriction Exception,26,95,60,0.2737,0.4333,0.2016,1.8611
+Uncapped Liability,Volume Restriction,26,98,65,0.2653,0.4000,0.1898,1.6653
+Change of Control,Rofr/Rofo/Rofn,26,95,68,0.2737,0.3824,0.1898,1.6421
+Liquidated Damages,Renewal Term,26,47,150,0.5532,0.1733,0.1520,1.5047
+Covenant Not to Sue,Uncapped Liability,26,76,98,0.3421,0.2653,0.1757,1.4243
+Non-Transferable License,Warranty Duration,26,116,65,0.2241,0.4000,0.1677,1.4069
+Non-Compete,Notice Period to Terminate Renewal,26,96,95,0.2708,0.2737,0.1576,1.1632
+License Grant,No-Solicit of Employees,26,205,49,0.1268,0.5306,0.1140,1.0560
+Agreement Date,No-Solicit of Customers,26,377,27,0.0690,0.9630,0.0688,1.0421
+Parties,Third Party Beneficiary,26,407,26,0.0639,1.0000,0.0639,1.0025
+Document Name,Third Party Beneficiary,26,408,26,0.0637,1.0000,0.0637,1.0000
+Joint IP Ownership,Uncapped Liability,25,39,98,0.6410,0.2551,0.2232,2.6688
+IP Ownership Assignment,No-Solicit of Employees,25,101,49,0.2475,0.5102,0.2000,2.0610
+Insurance,Liquidated Damages,25,134,47,0.1866,0.5319,0.1603,1.6196
+Uncapped Liability,Warranty Duration,25,98,65,0.2551,0.3846,0.1812,1.6013
+Affiliate License-Licensee,Exclusivity,25,47,147,0.5319,0.1701,0.1479,1.4763
+Liquidated Damages,Termination for Convenience,25,47,154,0.5319,0.1623,0.1420,1.4092
+Anti-Assignment,Most Favored Nation,25,302,25,0.0828,1.0000,0.0828,1.3510
+Governing Law,Most Favored Nation,25,354,25,0.0706,1.0000,0.0706,1.1525
+Governing Law,No-Solicit of Customers,25,354,27,0.0706,0.9259,0.0702,1.0672
+Agreement Date,Third Party Beneficiary,25,377,26,0.0663,0.9615,0.0661,1.0406
+Most Favored Nation,Parties,25,25,407,1.0000,0.0614,0.0614,1.0025
+Document Name,Most Favored Nation,25,408,25,0.0613,1.0000,0.0613,1.0000
+Covenant Not to Sue,Termination for Convenience,25,76,154,0.3289,0.1623,0.1220,0.8715
+Competitive Restriction Exception,Rofr/Rofo/Rofn,24,60,68,0.4000,0.3529,0.2308,2.4000
+No-Solicit of Employees,Non-Compete,24,49,96,0.4898,0.2500,0.1983,2.0816
+Exclusivity,Joint IP Ownership,24,147,39,0.1633,0.6154,0.1481,1.7080
+Competitive Restriction Exception,Uncapped Liability,24,60,98,0.4000,0.2449,0.1791,1.6653
+Non-Compete,Volume Restriction,24,96,65,0.2500,0.3692,0.1752,1.5692
+Insurance,No-Solicit of Employees,24,134,49,0.1791,0.4898,0.1509,1.4913
+Affiliate License-Licensee,Termination for Convenience,24,47,154,0.5106,0.1558,0.1356,1.3529
+Irrevocable or Perpetual License,Revenue/Profit Sharing,24,57,131,0.4211,0.1832,0.1463,1.3114
+Expiration Date,No-Solicit of Customers,24,335,27,0.0716,0.8889,0.0710,1.0826
+Joint IP Ownership,Non-Transferable License,23,39,116,0.5897,0.1983,0.1742,2.0743
+Affiliate License-Licensee,Uncapped Liability,23,47,98,0.4894,0.2347,0.1885,2.0373
+Irrevocable or Perpetual License,Non-Compete,23,57,96,0.4035,0.2396,0.1769,1.7149
+Liquidated Damages,Minimum Commitment,23,47,133,0.4894,0.1729,0.1465,1.5012
+License Grant,Non-Disparagement,23,205,31,0.1122,0.7419,0.1080,1.4766
+Anti-Assignment,No-Solicit of Customers,23,302,27,0.0762,0.8519,0.0752,1.1508
+Expiration Date,Most Favored Nation,23,335,25,0.0687,0.9200,0.0682,1.1205
+Audit Rights,No-Solicit of Employees,23,176,49,0.1307,0.4694,0.1139,1.0881
+Effective Date,No-Solicit of Customers,23,320,27,0.0719,0.8519,0.0710,1.0861
+Governing Law,Third Party Beneficiary,23,354,26,0.0650,0.8846,0.0644,1.0196
+Effective Date,Non-Disparagement,23,320,31,0.0719,0.7419,0.0701,0.9460
+Change of Control,Liquidated Damages,22,95,47,0.2316,0.4681,0.1833,2.0103
+Rofr/Rofo/Rofn,Uncapped Liability,22,68,98,0.3235,0.2245,0.1528,1.3469
+Irrevocable or Perpetual License,Minimum Commitment,22,57,133,0.3860,0.1654,0.1310,1.1840
+Anti-Assignment,Third Party Beneficiary,22,302,26,0.0728,0.8462,0.0719,1.1431
+Agreement Date,Most Favored Nation,22,377,25,0.0584,0.8800,0.0579,0.9524
+IP Ownership Assignment,Notice Period to Terminate Renewal,22,101,95,0.2178,0.2316,0.1264,0.9355
+Affiliate License-Licensee,Change of Control,21,47,95,0.4468,0.2211,0.1736,1.9189
+Liquidated Damages,Revenue/Profit Sharing,21,47,131,0.4468,0.1603,0.1338,1.3916
+Notice Period to Terminate Renewal,Volume Restriction,21,95,65,0.2211,0.3231,0.1511,1.3875
+IP Ownership Assignment,Volume Restriction,21,101,65,0.2079,0.3231,0.1448,1.3051
+Effective Date,Most Favored Nation,21,320,25,0.0656,0.8400,0.0648,1.0710
+Irrevocable or Perpetual License,Renewal Term,21,57,150,0.3684,0.1400,0.1129,1.0021
+Expiration Date,Third Party Beneficiary,21,335,26,0.0627,0.8077,0.0618,0.9837
+Competitive Restriction Exception,Termination for Convenience,21,60,154,0.3500,0.1364,0.1088,0.9273
+Termination for Convenience,Volume Restriction,21,154,65,0.1364,0.3231,0.1061,0.8559
+Joint IP Ownership,Non-Compete,20,39,96,0.5128,0.2083,0.1739,2.1795
+Change of Control,No-Solicit of Employees,20,95,49,0.2105,0.4082,0.1613,1.7530
+Change of Control,Irrevocable or Perpetual License,20,95,57,0.2105,0.3509,0.1515,1.5069
+Cap on Liability,Most Favored Nation,20,231,25,0.0866,0.8000,0.0847,1.4130
+IP Ownership Assignment,Warranty Duration,20,101,65,0.1980,0.3077,0.1370,1.2430
+Covenant Not to Sue,Notice Period to Terminate Renewal,20,76,95,0.2632,0.2105,0.1325,1.1302
+No-Solicit of Customers,Non-Compete,19,27,96,0.7037,0.1979,0.1827,2.9907
+Affiliate License-Licensee,Revenue/Profit Sharing,19,47,131,0.4043,0.1450,0.1195,1.2591
+Affiliate License-Licensee,Insurance,19,47,134,0.4043,0.1418,0.1173,1.2309
+No-Solicit of Employees,Revenue/Profit Sharing,19,49,131,0.3878,0.1450,0.1180,1.2077
+Exclusivity,No-Solicit of Employees,19,147,49,0.1293,0.3878,0.1073,1.0762
+Effective Date,Third Party Beneficiary,19,320,26,0.0594,0.7308,0.0581,0.9317
+Competitive Restriction Exception,No-Solicit of Employees,18,60,49,0.3000,0.3673,0.1978,2.4980
+Affiliate License-Licensee,Covenant Not to Sue,18,47,76,0.3830,0.2368,0.1714,2.0560
+Covenant Not to Sue,Irrevocable or Perpetual License,18,76,57,0.2368,0.3158,0.1565,1.6953
+Liquidated Damages,Non-Compete,18,47,96,0.3830,0.1875,0.1440,1.6277
+No-Solicit of Employees,Notice Period to Terminate Renewal,18,49,95,0.3673,0.1895,0.1429,1.5777
+Covenant Not to Sue,Rofr/Rofo/Rofn,18,76,68,0.2368,0.2647,0.1429,1.4211
+Insurance,Joint IP Ownership,18,134,39,0.1343,0.4615,0.1161,1.4053
+Competitive Restriction Exception,Notice Period to Terminate Renewal,18,60,95,0.3000,0.1895,0.1314,1.2884
+Change of Control,Warranty Duration,18,95,65,0.1895,0.2769,0.1268,1.1893
+Notice Period to Terminate Renewal,Rofr/Rofo/Rofn,18,95,68,0.1895,0.2647,0.1241,1.1368
+Minimum Commitment,No-Solicit of Employees,18,133,49,0.1353,0.3673,0.1098,1.1269
+Exclusivity,Liquidated Damages,18,147,47,0.1224,0.3830,0.1023,1.0630
+No-Solicit of Employees,Rofr/Rofo/Rofn,17,49,68,0.3469,0.2500,0.1700,2.0816
+Affiliate License-Licensor,License Grant,17,17,205,1.0000,0.0829,0.0829,1.9902
+Change of Control,Joint IP Ownership,17,95,39,0.1789,0.4359,0.1453,1.8721
+Irrevocable or Perpetual License,Warranty Duration,17,57,65,0.2982,0.2615,0.1619,1.8721
+Insurance,Non-Disparagement,17,134,31,0.1269,0.5484,0.1149,1.6697
+Exclusivity,Non-Disparagement,17,147,31,0.1156,0.5484,0.1056,1.5221
+IP Ownership Assignment,Liquidated Damages,17,101,47,0.1683,0.3617,0.1298,1.4611
+License Grant,Most Favored Nation,17,205,25,0.0829,0.6800,0.0798,1.3534
+Affiliate License-Licensor,Anti-Assignment,17,17,302,1.0000,0.0563,0.0563,1.3510
+Liquidated Damages,Non-Transferable License,17,47,116,0.3617,0.1466,0.1164,1.2722
+Affiliate License-Licensor,Governing Law,17,17,354,1.0000,0.0480,0.0480,1.1525
+Affiliate License-Licensor,Agreement Date,17,17,377,1.0000,0.0451,0.0451,1.0822
+Affiliate License-Licensor,Parties,17,17,407,1.0000,0.0418,0.0418,1.0025
+Affiliate License-Licensor,Document Name,17,17,408,1.0000,0.0417,0.0417,1.0000
+Affiliate License-Licensee,Renewal Term,17,47,150,0.3617,0.1133,0.0944,0.9838
+Irrevocable or Perpetual License,Joint IP Ownership,16,57,39,0.2807,0.4103,0.2000,2.9366
+Irrevocable or Perpetual License,Rofr/Rofo/Rofn,16,57,68,0.2807,0.2353,0.1468,1.6842
+Competitive Restriction Exception,Volume Restriction,16,60,65,0.2667,0.2462,0.1468,1.6738
+No-Solicit of Customers,Renewal Term,16,27,150,0.5926,0.1067,0.0994,1.6119
+Audit Rights,Most Favored Nation,16,176,25,0.0909,0.6400,0.0865,1.4836
+Competitive Restriction Exception,Covenant Not to Sue,16,60,76,0.2667,0.2105,0.1333,1.4316
+Audit Rights,No-Solicit of Customers,16,176,27,0.0909,0.5926,0.0856,1.3737
+Covenant Not to Sue,Warranty Duration,16,76,65,0.2105,0.2462,0.1280,1.3215
+No-Solicit of Employees,Non-Transferable License,16,49,116,0.3265,0.1379,0.1074,1.1485
+Affiliate License-Licensee,Minimum Commitment,16,47,133,0.3404,0.1203,0.0976,1.0443
+Cap on Liability,Non-Disparagement,16,231,31,0.0693,0.5161,0.0650,0.9116
+Price Restrictions,Renewal Term,15,15,150,1.0000,0.1000,0.1000,2.7200
+Covenant Not to Sue,Non-Disparagement,15,76,31,0.1974,0.4839,0.1630,2.5976
+Joint IP Ownership,Rofr/Rofo/Rofn,15,39,68,0.3846,0.2206,0.1630,2.3077
+IP Ownership Assignment,Non-Disparagement,15,101,31,0.1485,0.4839,0.1282,1.9546
+Non-Disparagement,Non-Transferable License,15,31,116,0.4839,0.1293,0.1136,1.7019
+Insurance,No-Solicit of Customers,15,134,27,0.1119,0.5556,0.1027,1.6915
+Exclusivity,Most Favored Nation,15,147,25,0.1020,0.6000,0.0955,1.6653
+Irrevocable or Perpetual License,Volume Restriction,15,57,65,0.2632,0.2308,0.1402,1.6518
+Most Favored Nation,Post-Termination Services,15,25,153,0.6000,0.0980,0.0920,1.6000
+Affiliate License-Licensor,Cap on Liability,15,17,231,0.8824,0.0649,0.0644,1.5584
+Minimum Commitment,Non-Disparagement,15,133,31,0.1128,0.4839,0.1007,1.4844
+No-Solicit of Customers,Post-Termination Services,15,27,153,0.5556,0.0980,0.0909,1.4815
+Liquidated Damages,Notice Period to Terminate Renewal,15,47,95,0.3191,0.1579,0.1181,1.3707
+Affiliate License-Licensee,Non-Compete,15,47,96,0.3191,0.1562,0.1172,1.3564
+Expiration Date,Price Restrictions,15,335,15,0.0448,1.0000,0.0448,1.2179
+Joint IP Ownership,Minimum Commitment,15,39,133,0.3846,0.1128,0.0955,1.1799
+License Grant,Third Party Beneficiary,15,205,26,0.0732,0.5769,0.0694,1.1482
+Affiliate License-Licensor,Expiration Date,15,17,335,0.8824,0.0448,0.0445,1.0746
+Joint IP Ownership,Termination for Convenience,15,39,154,0.3846,0.0974,0.0843,1.0190
+Parties,Price Restrictions,15,407,15,0.0369,1.0000,0.0369,1.0025
+Document Name,Price Restrictions,15,408,15,0.0368,1.0000,0.0368,1.0000
+Change of Control,Volume Restriction,15,95,65,0.1579,0.2308,0.1034,0.9911
+Cap on Liability,No-Solicit of Customers,15,231,27,0.0649,0.5556,0.0617,0.9812
+Non-Compete,Warranty Duration,15,96,65,0.1562,0.2308,0.1027,0.9808
+No-Solicit of Customers,No-Solicit of Employees,14,27,49,0.5185,0.2857,0.2258,4.3175
+Competitive Restriction Exception,No-Solicit of Customers,14,60,27,0.2333,0.5185,0.1918,3.5259
+IP Ownership Assignment,No-Solicit of Customers,14,101,27,0.1386,0.5185,0.1228,2.0946
+Affiliate License-Licensee,Rofr/Rofo/Rofn,14,47,68,0.2979,0.2059,0.1386,1.7872
+Minimum Commitment,Most Favored Nation,14,133,25,0.1053,0.5600,0.0972,1.7179
+Covenant Not to Sue,No-Solicit of Employees,14,76,49,0.1842,0.2857,0.1261,1.5338
+Most Favored Nation,Renewal Term,14,25,150,0.5600,0.0933,0.0870,1.5232
+Post-Termination Services,Third Party Beneficiary,14,153,26,0.0915,0.5385,0.0848,1.4359
+Volume Restriction,Warranty Duration,14,65,65,0.2154,0.2154,0.1207,1.3520
+Non-Disparagement,Post-Termination Services,14,31,153,0.4516,0.0915,0.0824,1.2043
+Effective Date,Price Restrictions,14,320,15,0.0437,0.9333,0.0436,1.1900
+Governing Law,Unlimited/All-You-Can-Eat-License,14,354,14,0.0395,1.0000,0.0395,1.1525
+Agreement Date,Unlimited/All-You-Can-Eat-License,14,377,14,0.0371,1.0000,0.0371,1.0822
+Governing Law,Price Restrictions,14,354,15,0.0395,0.9333,0.0394,1.0757
+Parties,Unlimited/All-You-Can-Eat-License,14,407,14,0.0344,1.0000,0.0344,1.0025
+Document Name,Unlimited/All-You-Can-Eat-License,14,408,14,0.0343,1.0000,0.0343,1.0000
+Joint IP Ownership,Renewal Term,14,39,150,0.3590,0.0933,0.0800,0.9764
+Cap on Liability,Third Party Beneficiary,14,231,26,0.0606,0.5385,0.0576,0.9510
+Revenue/Profit Sharing,Warranty Duration,14,131,65,0.1069,0.2154,0.0769,0.6708
+Affiliate License-Licensee,Affiliate License-Licensor,13,47,17,0.2766,0.7647,0.2549,6.6383
+Affiliate License-Licensor,IP Ownership Assignment,13,17,101,0.7647,0.1287,0.1238,3.0891
+Joint IP Ownership,Volume Restriction,13,39,65,0.3333,0.2000,0.1429,2.0923
+Competitive Restriction Exception,Liquidated Damages,13,60,47,0.2167,0.2766,0.1383,1.8809
+License Grant,Unlimited/All-You-Can-Eat-License,13,205,14,0.0634,0.9286,0.0631,1.8481
+Affiliate License-Licensor,Audit Rights,13,17,176,0.7647,0.0739,0.0722,1.7727
+No-Solicit of Employees,Warranty Duration,13,49,65,0.2653,0.2000,0.1287,1.6653
+Most Favored Nation,Termination for Convenience,13,25,154,0.5200,0.0844,0.0783,1.3777
+Exclusivity,No-Solicit of Customers,13,147,27,0.0884,0.4815,0.0807,1.3364
+Anti-Assignment,Unlimited/All-You-Can-Eat-License,13,302,14,0.0430,0.9286,0.0429,1.2545
+Rofr/Rofo/Rofn,Volume Restriction,13,68,65,0.1912,0.2000,0.1083,1.2000
+Effective Date,Unlimited/All-You-Can-Eat-License,13,320,14,0.0406,0.9286,0.0405,1.1839
+Anti-Assignment,Price Restrictions,13,302,15,0.0430,0.8667,0.0428,1.1709
+Audit Rights,Third Party Beneficiary,13,176,26,0.0739,0.5000,0.0688,1.1591
+Covenant Not to Sue,Volume Restriction,13,76,65,0.1711,0.2000,0.1016,1.0737
+Affiliate License-Licensor,Effective Date,13,17,320,0.7647,0.0406,0.0401,0.9750
+Audit Rights,Non-Disparagement,13,176,31,0.0739,0.4194,0.0670,0.9721
+License Grant,No-Solicit of Customers,13,205,27,0.0634,0.4815,0.0594,0.9583
+Agreement Date,Price Restrictions,13,377,15,0.0345,0.8667,0.0343,0.9379
+Affiliate License-Licensor,Irrevocable or Perpetual License,12,17,57,0.7059,0.2105,0.1935,5.0526
+Liquidated Damages,No-Solicit of Employees,12,47,49,0.2553,0.2449,0.1429,2.1259
+Cap on Liability,Source Code Escrow,12,231,12,0.0519,1.0000,0.0519,1.7662
+Non-Transferable License,Third Party Beneficiary,12,116,26,0.1034,0.4615,0.0923,1.6233
+Insurance,Most Favored Nation,12,134,25,0.0896,0.4800,0.0816,1.4615
+No-Solicit of Customers,Revenue/Profit Sharing,12,27,131,0.4444,0.0916,0.0822,1.3842
+Termination for Convenience,Third Party Beneficiary,12,154,26,0.0779,0.4615,0.0714,1.2228
+Governing Law,Source Code Escrow,12,354,12,0.0339,1.0000,0.0339,1.1525
+Liquidated Damages,Uncapped Liability,12,47,98,0.2553,0.1224,0.0902,1.0630
+Expiration Date,Unlimited/All-You-Can-Eat-License,12,335,14,0.0358,0.8571,0.0356,1.0439
+No-Solicit of Employees,Uncapped Liability,12,49,98,0.2449,0.1224,0.0889,1.0196
+Parties,Source Code Escrow,12,407,12,0.0295,1.0000,0.0295,1.0025
+Document Name,Source Code Escrow,12,408,12,0.0294,1.0000,0.0294,1.0000
+Non-Transferable License,Source Code Escrow,11,116,12,0.0948,0.9167,0.0940,3.2241
+Affiliate License-Licensee,Joint IP Ownership,11,47,39,0.2340,0.2821,0.1467,2.4484
+Affiliate License-Licensor,Non-Transferable License,11,17,116,0.6471,0.0948,0.0902,2.2759
+License Grant,Source Code Escrow,11,205,12,0.0537,0.9167,0.0534,1.8244
+Non-Compete,Third Party Beneficiary,11,96,26,0.1146,0.4231,0.0991,1.7981
+Change of Control,No-Solicit of Customers,11,95,27,0.1158,0.4074,0.0991,1.7497
+Affiliate License-Licensor,Post-Termination Services,11,17,153,0.6471,0.0719,0.0692,1.7255
+Affiliate License-Licensor,Termination for Convenience,11,17,154,0.6471,0.0714,0.0688,1.7143
+IP Ownership Assignment,Third Party Beneficiary,11,101,26,0.1089,0.4231,0.0948,1.7091
+Non-Compete,Non-Disparagement,11,96,31,0.1146,0.3548,0.0948,1.5081
+Most Favored Nation,Revenue/Profit Sharing,11,25,131,0.4400,0.0840,0.0759,1.3704
+Competitive Restriction Exception,Irrevocable or Perpetual License,11,60,57,0.1833,0.1930,0.1038,1.3123
+Cap on Liability,Price Restrictions,11,231,15,0.0476,0.7333,0.0468,1.2952
+Insurance,Third Party Beneficiary,11,134,26,0.0821,0.4231,0.0738,1.2882
+Anti-Assignment,Source Code Escrow,11,302,12,0.0364,0.9167,0.0363,1.2384
+Expiration Date,Source Code Escrow,11,335,12,0.0328,0.9167,0.0327,1.1164
+Non-Disparagement,Revenue/Profit Sharing,11,31,131,0.3548,0.0840,0.0728,1.1051
+Covenant Not to Sue,No-Solicit of Customers,10,76,27,0.1316,0.3704,0.1075,1.9883
+Affiliate License-Licensor,Insurance,10,17,134,0.5882,0.0746,0.0709,1.7910
+IP Ownership Assignment,Most Favored Nation,10,101,25,0.0990,0.4000,0.0862,1.6158
+No-Solicit of Customers,Non-Transferable License,10,27,116,0.3704,0.0862,0.0752,1.3027
+Liquidated Damages,Rofr/Rofo/Rofn,10,47,68,0.2128,0.1471,0.0952,1.2766
+Cap on Liability,Unlimited/All-You-Can-Eat-License,10,231,14,0.0433,0.7143,0.0426,1.2616
+No-Solicit of Customers,Termination for Convenience,10,27,154,0.3704,0.0649,0.0585,0.9812
+Agreement Date,Source Code Escrow,10,377,12,0.0265,0.8333,0.0264,0.9019
+Non-Disparagement,Renewal Term,10,31,150,0.3226,0.0667,0.0585,0.8774
+Irrevocable or Perpetual License,Notice Period to Terminate Renewal,10,57,95,0.1754,0.1053,0.0704,0.7535
+Irrevocable or Perpetual License,Source Code Escrow,9,57,12,0.1579,0.7500,0.1500,5.3684
+Notice Period to Terminate Renewal,Price Restrictions,9,95,15,0.0947,0.6000,0.0891,2.5768
+Most Favored Nation,Volume Restriction,9,25,65,0.3600,0.1385,0.1111,2.2597
+Post-Termination Services,Source Code Escrow,9,153,12,0.0588,0.7500,0.0577,2.0000
+Source Code Escrow,Termination for Convenience,9,12,154,0.7500,0.0584,0.0573,1.9870
+Minimum Commitment,Price Restrictions,9,133,15,0.0677,0.6000,0.0647,1.8406
+Audit Rights,Source Code Escrow,9,176,12,0.0511,0.7500,0.0503,1.7386
+Affiliate License-Licensor,Revenue/Profit Sharing,9,17,131,0.5294,0.0687,0.0647,1.6489
+Change of Control,Most Favored Nation,9,95,25,0.0947,0.3600,0.0811,1.5461
+Most Favored Nation,Notice Period to Terminate Renewal,9,25,95,0.3600,0.0947,0.0811,1.5461
+Most Favored Nation,Uncapped Liability,9,25,98,0.3600,0.0918,0.0789,1.4988
+Change of Control,Third Party Beneficiary,9,95,26,0.0947,0.3462,0.0804,1.4866
+Third Party Beneficiary,Uncapped Liability,9,26,98,0.3462,0.0918,0.0783,1.4411
+No-Solicit of Customers,Notice Period to Terminate Renewal,9,27,95,0.3333,0.0947,0.0796,1.4316
+No-Solicit of Customers,Uncapped Liability,9,27,98,0.3333,0.0918,0.0776,1.3878
+Irrevocable or Perpetual License,No-Solicit of Employees,9,57,49,0.1579,0.1837,0.0928,1.3147
+Affiliate License-Licensee,Competitive Restriction Exception,9,47,60,0.1915,0.1500,0.0918,1.3021
+Most Favored Nation,Non-Transferable License,9,25,116,0.3600,0.0776,0.0682,1.2662
+Covenant Not to Sue,Joint IP Ownership,9,76,39,0.1184,0.2308,0.0849,1.2389
+Affiliate License-Licensee,Warranty Duration,9,47,65,0.1915,0.1385,0.0874,1.2020
+Liquidated Damages,Warranty Duration,9,47,65,0.1915,0.1385,0.0874,1.2020
+License Grant,Price Restrictions,9,205,15,0.0439,0.6000,0.0427,1.1941
+Minimum Commitment,Third Party Beneficiary,9,133,26,0.0677,0.3462,0.0600,1.0619
+Minimum Commitment,No-Solicit of Customers,9,133,27,0.0677,0.3333,0.0596,1.0226
+Joint IP Ownership,Notice Period to Terminate Renewal,9,39,95,0.2308,0.0947,0.0720,0.9911
+Exclusivity,Third Party Beneficiary,9,147,26,0.0612,0.3462,0.0549,0.9608
+Effective Date,Source Code Escrow,9,320,12,0.0281,0.7500,0.0279,0.9563
+Competitive Restriction Exception,Warranty Duration,9,60,65,0.1500,0.1385,0.0776,0.9415
+Renewal Term,Third Party Beneficiary,9,150,26,0.0600,0.3462,0.0539,0.9415
+Affiliate License-Licensee,Notice Period to Terminate Renewal,9,47,95,0.1915,0.0947,0.0677,0.8224
+Non-Disparagement,Termination for Convenience,9,31,154,0.2903,0.0584,0.0511,0.7692
+Competitive Restriction Exception,Third Party Beneficiary,8,60,26,0.1333,0.3077,0.1026,2.0923
+Affiliate License-Licensor,Uncapped Liability,8,17,98,0.4706,0.0816,0.0748,1.9592
+Revenue/Profit Sharing,Unlimited/All-You-Can-Eat-License,8,131,14,0.0611,0.5714,0.0584,1.7797
+No-Solicit of Customers,Rofr/Rofo/Rofn,8,27,68,0.2963,0.1176,0.0920,1.7778
+Competitive Restriction Exception,Non-Disparagement,8,60,31,0.1333,0.2581,0.0964,1.7548
+Renewal Term,Unlimited/All-You-Can-Eat-License,8,150,14,0.0533,0.5714,0.0513,1.5543
+Exclusivity,Price Restrictions,8,147,15,0.0544,0.5333,0.0519,1.4803
+Post-Termination Services,Price Restrictions,8,153,15,0.0523,0.5333,0.0500,1.4222
+Competitive Restriction Exception,Joint IP Ownership,8,60,39,0.1333,0.2051,0.0879,1.3949
+Most Favored Nation,Non-Compete,8,25,96,0.3200,0.0833,0.0708,1.3600
+Irrevocable or Perpetual License,Liquidated Damages,8,57,47,0.1404,0.1702,0.0833,1.2184
+Change of Control,Non-Disparagement,8,95,31,0.0842,0.2581,0.0678,1.1083
+Affiliate License-Licensee,Volume Restriction,8,47,65,0.1702,0.1231,0.0769,1.0684
+Revenue/Profit Sharing,Third Party Beneficiary,8,131,26,0.0611,0.3077,0.0537,0.9583
+Rofr/Rofo/Rofn,Warranty Duration,8,68,65,0.1176,0.1231,0.0640,0.7385
+Unlimited/All-You-Can-Eat-License,Volume Restriction,7,14,65,0.5000,0.1077,0.0972,3.1385
+Source Code Escrow,Uncapped Liability,7,12,98,0.5833,0.0714,0.0680,2.4286
+Liquidated Damages,Third Party Beneficiary,7,47,26,0.1489,0.2692,0.1061,2.3372
+No-Solicit of Employees,Third Party Beneficiary,7,49,26,0.1429,0.2692,0.1029,2.2418
+Non-Transferable License,Unlimited/All-You-Can-Eat-License,7,116,14,0.0603,0.5000,0.0569,1.7586
+Most Favored Nation,Warranty Duration,7,25,65,0.2800,0.1077,0.0843,1.7575
+Affiliate License-Licensor,Non-Compete,7,17,96,0.4118,0.0729,0.0660,1.7500
+Most Favored Nation,Rofr/Rofo/Rofn,7,25,68,0.2800,0.1029,0.0814,1.6800
+Rofr/Rofo/Rofn,Third Party Beneficiary,7,68,26,0.1029,0.2692,0.0805,1.6154
+Insurance,Price Restrictions,7,134,15,0.0522,0.4667,0.0493,1.4209
+Non-Disparagement,Rofr/Rofo/Rofn,7,31,68,0.2258,0.1029,0.0761,1.3548
+Affiliate License-Licensor,Minimum Commitment,7,17,133,0.4118,0.0526,0.0490,1.2632
+Audit Rights,Unlimited/All-You-Can-Eat-License,7,176,14,0.0398,0.5000,0.0383,1.1591
+Notice Period to Terminate Renewal,Third Party Beneficiary,7,95,26,0.0737,0.2692,0.0614,1.1563
+Affiliate License-Licensor,Exclusivity,7,17,147,0.4118,0.0476,0.0446,1.1429
+Source Code Escrow,Warranty Duration,6,12,65,0.5000,0.0923,0.0845,3.1385
+Price Restrictions,Warranty Duration,6,15,65,0.4000,0.0923,0.0811,2.5108
+Change of Control,Source Code Escrow,6,95,12,0.0632,0.5000,0.0594,2.1474
+Affiliate License-Licensee,Most Favored Nation,6,47,25,0.1277,0.2400,0.0909,2.0834
+IP Ownership Assignment,Source Code Escrow,6,101,12,0.0594,0.5000,0.0561,2.0198
+Uncapped Liability,Unlimited/All-You-Can-Eat-License,6,98,14,0.0612,0.4286,0.0566,1.7843
+Change of Control,Price Restrictions,6,95,15,0.0632,0.4000,0.0577,1.7179
+Irrevocable or Perpetual License,Most Favored Nation,6,57,25,0.1053,0.2400,0.0789,1.7179
+Price Restrictions,Uncapped Liability,6,15,98,0.4000,0.0612,0.0561,1.6653
+Irrevocable or Perpetual License,Third Party Beneficiary,6,57,26,0.1053,0.2308,0.0779,1.6518
+IP Ownership Assignment,Price Restrictions,6,101,15,0.0594,0.4000,0.0545,1.6158
+No-Solicit of Employees,Non-Disparagement,6,49,31,0.1224,0.1935,0.0811,1.6116
+Affiliate License-Licensor,Change of Control,6,17,95,0.3529,0.0632,0.0566,1.5158
+No-Solicit of Customers,Warranty Duration,6,27,65,0.2222,0.0923,0.0698,1.3949
+Renewal Term,Source Code Escrow,6,150,12,0.0400,0.5000,0.0385,1.3600
+Covenant Not to Sue,Third Party Beneficiary,6,76,26,0.0789,0.2308,0.0625,1.2389
+Post-Termination Services,Unlimited/All-You-Can-Eat-License,6,153,14,0.0392,0.4286,0.0373,1.1429
+Joint IP Ownership,Warranty Duration,6,39,65,0.1538,0.0923,0.0612,0.9657
+Non-Disparagement,Uncapped Liability,6,31,98,0.1935,0.0612,0.0488,0.8058
+Liquidated Damages,Volume Restriction,6,47,65,0.1277,0.0923,0.0566,0.8013
+No-Solicit of Employees,Volume Restriction,6,49,65,0.1224,0.0923,0.0556,0.7686
+Covenant Not to Sue,Liquidated Damages,6,76,47,0.0789,0.1277,0.0513,0.6853
+Joint IP Ownership,Unlimited/All-You-Can-Eat-License,5,39,14,0.1282,0.3571,0.1042,3.7363
+Affiliate License-Licensor,Joint IP Ownership,5,17,39,0.2941,0.1282,0.0980,3.0769
+Source Code Escrow,Volume Restriction,5,12,65,0.4167,0.0769,0.0694,2.6154
+Irrevocable or Perpetual License,Unlimited/All-You-Can-Eat-License,5,57,14,0.0877,0.3571,0.0758,2.5564
+Joint IP Ownership,Most Favored Nation,5,39,25,0.1282,0.2000,0.0847,2.0923
+Price Restrictions,Volume Restriction,5,15,65,0.3333,0.0769,0.0667,2.0923
+Affiliate License-Licensor,Competitive Restriction Exception,5,17,60,0.2941,0.0833,0.0694,2.0000
+Covenant Not to Sue,Unlimited/All-You-Can-Eat-License,5,76,14,0.0658,0.3571,0.0588,1.9173
+Non-Compete,Source Code Escrow,5,96,12,0.0521,0.4167,0.0485,1.7708
+Liquidated Damages,No-Solicit of Customers,5,47,27,0.1064,0.1852,0.0725,1.6076
+Affiliate License-Licensor,Covenant Not to Sue,5,17,76,0.2941,0.0658,0.0568,1.5789
+Notice Period to Terminate Renewal,Unlimited/All-You-Can-Eat-License,5,95,14,0.0526,0.3571,0.0481,1.5338
+Competitive Restriction Exception,Most Favored Nation,5,60,25,0.0833,0.2000,0.0625,1.3600
+Revenue/Profit Sharing,Source Code Escrow,5,131,12,0.0382,0.4167,0.0362,1.2977
+Insurance,Source Code Escrow,5,134,12,0.0373,0.4167,0.0355,1.2687
+Non-Transferable License,Price Restrictions,5,116,15,0.0431,0.3333,0.0397,1.1724
+No-Solicit of Customers,Volume Restriction,5,27,65,0.1852,0.0769,0.0575,1.1624
+Irrevocable or Perpetual License,Non-Disparagement,5,57,31,0.0877,0.1613,0.0602,1.1545
+Minimum Commitment,Unlimited/All-You-Can-Eat-License,5,133,14,0.0376,0.3571,0.0352,1.0956
+Covenant Not to Sue,Most Favored Nation,5,76,25,0.0658,0.2000,0.0521,1.0737
+Non-Disparagement,Volume Restriction,5,31,65,0.1613,0.0769,0.0549,1.0124
+Exclusivity,Unlimited/All-You-Can-Eat-License,5,147,14,0.0340,0.3571,0.0321,0.9913
+Affiliate License-Licensee,No-Solicit of Employees,5,47,49,0.1064,0.1020,0.0549,0.8858
+Price Restrictions,Termination for Convenience,5,15,154,0.3333,0.0325,0.0305,0.8831
+Affiliate License-Licensor,Renewal Term,5,17,150,0.2941,0.0333,0.0309,0.8000
+Audit Rights,Price Restrictions,5,176,15,0.0284,0.3333,0.0269,0.7727
+Joint IP Ownership,Source Code Escrow,4,39,12,0.1026,0.3333,0.0851,3.4872
+Liquidated Damages,Source Code Escrow,4,47,12,0.0851,0.3333,0.0727,2.8936
+Liquidated Damages,Price Restrictions,4,47,15,0.0851,0.2667,0.0690,2.3149
+Competitive Restriction Exception,Source Code Escrow,4,60,12,0.0667,0.3333,0.0588,2.2667
+Affiliate License-Licensor,Liquidated Damages,4,17,47,0.2353,0.0851,0.0667,2.0426
+No-Solicit of Customers,Non-Disparagement,4,27,31,0.1481,0.1290,0.0741,1.9498
+Unlimited/All-You-Can-Eat-License,Warranty Duration,4,14,65,0.2857,0.0615,0.0533,1.7934
+Joint IP Ownership,No-Solicit of Customers,4,39,27,0.1026,0.1481,0.0645,1.5499
+Affiliate License-Licensor,Volume Restriction,4,17,65,0.2353,0.0615,0.0513,1.4769
+Affiliate License-Licensor,Warranty Duration,4,17,65,0.2353,0.0615,0.0513,1.4769
+Covenant Not to Sue,Price Restrictions,4,76,15,0.0526,0.2667,0.0460,1.4316
+Notice Period to Terminate Renewal,Source Code Escrow,4,95,12,0.0421,0.3333,0.0388,1.4316
+Affiliate License-Licensor,Rofr/Rofo/Rofn,4,17,68,0.2353,0.0588,0.0494,1.4118
+Joint IP Ownership,Non-Disparagement,4,39,31,0.1026,0.1290,0.0606,1.3499
+Affiliate License-Licensee,No-Solicit of Customers,4,47,27,0.0851,0.1481,0.0571,1.2861
+Non-Compete,Unlimited/All-You-Can-Eat-License,4,96,14,0.0417,0.2857,0.0377,1.2143
+Liquidated Damages,Non-Disparagement,4,47,31,0.0851,0.1290,0.0541,1.1201
+Minimum Commitment,Source Code Escrow,4,133,12,0.0301,0.3333,0.0284,1.0226
+Affiliate License-Licensor,Notice Period to Terminate Renewal,4,17,95,0.2353,0.0421,0.0370,1.0105
+Third Party Beneficiary,Volume Restriction,4,26,65,0.1538,0.0615,0.0460,0.9657
+Third Party Beneficiary,Warranty Duration,4,26,65,0.1538,0.0615,0.0460,0.9657
+Exclusivity,Source Code Escrow,4,147,12,0.0272,0.3333,0.0258,0.9252
+Non-Disparagement,Warranty Duration,4,31,65,0.1290,0.0615,0.0435,0.8099
+Source Code Escrow,Third Party Beneficiary,3,12,26,0.2500,0.1154,0.0857,3.9231
+Most Favored Nation,Unlimited/All-You-Can-Eat-License,3,25,14,0.1200,0.2143,0.0833,3.4971
+Affiliate License-Licensor,Most Favored Nation,3,17,25,0.1765,0.1200,0.0769,2.8800
+No-Solicit of Employees,Source Code Escrow,3,49,12,0.0612,0.2500,0.0517,2.0816
+Affiliate License-Licensee,Unlimited/All-You-Can-Eat-License,3,47,14,0.0638,0.2143,0.0517,1.8602
+No-Solicit of Customers,Third Party Beneficiary,3,27,26,0.1111,0.1154,0.0600,1.7436
+No-Solicit of Employees,Price Restrictions,3,49,15,0.0612,0.2000,0.0492,1.6653
+Affiliate License-Licensor,No-Solicit of Employees,3,17,49,0.1765,0.0612,0.0476,1.4694
+Competitive Restriction Exception,Price Restrictions,3,60,15,0.0500,0.2000,0.0417,1.3600
+Price Restrictions,Rofr/Rofo/Rofn,3,15,68,0.2000,0.0441,0.0375,1.2000
+Liquidated Damages,Most Favored Nation,3,47,25,0.0638,0.1200,0.0435,1.0417
+Affiliate License-Licensee,Third Party Beneficiary,3,47,26,0.0638,0.1154,0.0429,1.0016
+Most Favored Nation,No-Solicit of Employees,3,25,49,0.1200,0.0612,0.0423,0.9992
+Change of Control,Unlimited/All-You-Can-Eat-License,3,95,14,0.0316,0.2143,0.0283,0.9203
+Affiliate License-Licensee,Non-Disparagement,3,47,31,0.0638,0.0968,0.0400,0.8401
+Joint IP Ownership,Liquidated Damages,3,39,47,0.0769,0.0638,0.0361,0.6678
+Joint IP Ownership,No-Solicit of Employees,3,39,49,0.0769,0.0612,0.0353,0.6405
+Non-Disparagement,Notice Period to Terminate Renewal,3,31,95,0.0968,0.0316,0.0244,0.4156
+Source Code Escrow,Unlimited/All-You-Can-Eat-License,2,12,14,0.1667,0.1429,0.0833,4.8571
+Third Party Beneficiary,Unlimited/All-You-Can-Eat-License,2,26,14,0.0769,0.1429,0.0526,2.2418
+No-Solicit of Customers,Price Restrictions,2,27,15,0.0741,0.1333,0.0500,2.0148
+Affiliate License-Licensee,Source Code Escrow,2,47,12,0.0426,0.1667,0.0351,1.4468
+Most Favored Nation,Third Party Beneficiary,2,25,26,0.0800,0.0769,0.0408,1.2554
+Most Favored Nation,Non-Disparagement,2,25,31,0.0800,0.0645,0.0370,1.0529
+Non-Disparagement,Third Party Beneficiary,2,31,26,0.0645,0.0769,0.0364,1.0124
+Rofr/Rofo/Rofn,Source Code Escrow,2,68,12,0.0294,0.1667,0.0256,1.0000
+Rofr/Rofo/Rofn,Unlimited/All-You-Can-Eat-License,2,68,14,0.0294,0.1429,0.0250,0.8571
+IP Ownership Assignment,Unlimited/All-You-Can-Eat-License,2,101,14,0.0198,0.1429,0.0177,0.5771
+Non-Compete,Price Restrictions,2,96,15,0.0208,0.1333,0.0183,0.5667
+Irrevocable or Perpetual License,No-Solicit of Customers,2,57,27,0.0351,0.0741,0.0244,0.5302
+Affiliate License-Licensee,Liquidated Damages,2,47,47,0.0426,0.0426,0.0217,0.3694
+Price Restrictions,Source Code Escrow,1,15,12,0.0667,0.0833,0.0385,2.2667
+Affiliate License-Licensor,Source Code Escrow,1,17,12,0.0588,0.0833,0.0357,2.0000
+Affiliate License-Licensor,Unlimited/All-You-Can-Eat-License,1,17,14,0.0588,0.0714,0.0333,1.7143
+Affiliate License-Licensor,Price Restrictions,1,17,15,0.0588,0.0667,0.0323,1.6000
+No-Solicit of Customers,Source Code Escrow,1,27,12,0.0370,0.0833,0.0263,1.2593
+Most Favored Nation,Price Restrictions,1,25,15,0.0400,0.0667,0.0256,1.0880
+Affiliate License-Licensor,Third Party Beneficiary,1,17,26,0.0588,0.0385,0.0238,0.9231
+Affiliate License-Licensor,No-Solicit of Customers,1,17,27,0.0588,0.0370,0.0233,0.8889
+Affiliate License-Licensor,Non-Disparagement,1,17,31,0.0588,0.0323,0.0213,0.7742
+Joint IP Ownership,Price Restrictions,1,39,15,0.0256,0.0667,0.0189,0.6974
+Most Favored Nation,No-Solicit of Customers,1,25,27,0.0400,0.0370,0.0196,0.6044
+No-Solicit of Employees,Unlimited/All-You-Can-Eat-License,1,49,14,0.0204,0.0714,0.0161,0.5948
+Affiliate License-Licensee,Price Restrictions,1,47,15,0.0213,0.0667,0.0164,0.5787
+Competitive Restriction Exception,Unlimited/All-You-Can-Eat-License,1,60,14,0.0167,0.0714,0.0137,0.4857
+Irrevocable or Perpetual License,Price Restrictions,1,57,15,0.0175,0.0667,0.0141,0.4772
+Covenant Not to Sue,Source Code Escrow,1,76,12,0.0132,0.0833,0.0115,0.4474
+Joint IP Ownership,Third Party Beneficiary,1,39,26,0.0256,0.0385,0.0156,0.4024
+Price Restrictions,Revenue/Profit Sharing,1,15,131,0.0667,0.0076,0.0069,0.2076
+Termination for Convenience,Unlimited/All-You-Can-Eat-License,1,154,14,0.0065,0.0714,0.0060,0.1892

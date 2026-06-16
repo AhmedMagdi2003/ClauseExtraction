@@ -1,0 +1,181 @@
+#!/usr/bin/env python3
+"""Convert chunked clause examples into Qwen chat SFT JSONL format."""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+from pathlib import Path
+from typing import Any, Iterable
+
+
+SYSTEM_PROMPT = (
+    "You are a legal clause extraction assistant. "
+    "Extract only the requested clause text from the provided contract chunk. "
+    "If the requested clause is not present in the chunk, respond exactly with NO_ANSWER."
+)
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description="Prepare chunked clause data as Qwen chat-format SFT JSONL."
+    )
+    parser.add_argument(
+        "--input-dir",
+        default="data/processed/selected_clause_finetune_qwen512",
+        help="Input chunked dataset with train/validation/test JSONL files.",
+    )
+    parser.add_argument(
+        "--out-dir",
+        default="data/processed/qwen_clause_sft_512",
+        help="Output directory for Qwen chat-format JSONL files.",
+    )
+    parser.add_argument(
+        "--system-prompt",
+        default=SYSTEM_PROMPT,
+        help="System message used for Qwen chat fine-tuning.",
+    )
+    return parser.parse_args()
+
+
+def iter_jsonl(path: Path) -> Iterable[dict[str, Any]]:
+    with path.open(encoding="utf-8") as f:
+        for line in f:
+            if line.strip():
+                yield json.loads(line)
+
+
+def write_jsonl(path: Path, rows: Iterable[dict[str, Any]]) -> int:
+    count = 0
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8") as f:
+        for row in rows:
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+            count += 1
+    return count
+
+
+def write_csv(path: Path, fieldnames: list[str], rows: Iterable[dict[str, Any]]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=fieldnames)
+        writer.writeheader()
+        for row in rows:
+            writer.writerow({field: row.get(field, "") for field in fieldnames})
+
+
+def user_prompt(row: dict[str, Any]) -> str:
+    return (
+        f"{row['instruction']}\n\n"
+        f"Category: {row['category']}\n\n"
+        f"Contract chunk:\n{row['input']}"
+    )
+
+
+def to_qwen_row(row: dict[str, Any], system_prompt: str) -> dict[str, Any]:
+    return {
+        "messages": [
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_prompt(row)},
+            {"role": "assistant", "content": row["output"]},
+        ],
+        "id": row.get("id", ""),
+        "split": row.get("split", ""),
+        "contract": row.get("contract", ""),
+        "category": row.get("category", ""),
+        "is_positive": row.get("is_positive", ""),
+        "chunk_words": row.get("chunk_words", ""),
+        "chunk_chars": row.get("chunk_chars", ""),
+        "answer_start_in_chunk": row.get("answer_start_in_chunk", ""),
+        "answer_end_in_chunk": row.get("answer_end_in_chunk", ""),
+        "output": row.get("output", ""),
+    }
+
+
+def convert_split(
+    input_path: Path, output_path: Path, system_prompt: str
+) -> tuple[int, list[dict[str, Any]]]:
+    rows = []
+    metadata = []
+    for row in iter_jsonl(input_path):
+        qwen_row = to_qwen_row(row, system_prompt)
+        rows.append(qwen_row)
+        metadata.append(
+            {
+                "id": qwen_row["id"],
+                "split": qwen_row["split"],
+                "contract": qwen_row["contract"],
+                "category": qwen_row["category"],
+                "is_positive": qwen_row["is_positive"],
+                "chunk_words": qwen_row["chunk_words"],
+                "chunk_chars": qwen_row["chunk_chars"],
+                "output_chars": len(str(qwen_row["output"])),
+                "output_preview": str(qwen_row["output"])[:200],
+            }
+        )
+    return write_jsonl(output_path, rows), metadata
+
+
+def main() -> None:
+    args = parse_args()
+    input_dir = Path(args.input_dir)
+    out_dir = Path(args.out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    counts = {}
+    all_metadata = []
+    for split in ["train", "validation", "test"]:
+        input_path = input_dir / f"{split}.jsonl"
+        if not input_path.exists():
+            continue
+        output_path = out_dir / f"{split}.jsonl"
+        count, metadata = convert_split(input_path, output_path, args.system_prompt)
+        counts[split] = count
+        all_metadata.extend(metadata)
+
+    write_csv(
+        out_dir / "metadata.csv",
+        [
+            "id",
+            "split",
+            "contract",
+            "category",
+            "is_positive",
+            "chunk_words",
+            "chunk_chars",
+            "output_chars",
+            "output_preview",
+        ],
+        all_metadata,
+    )
+
+    readme_lines = [
+        "# Qwen Clause SFT Dataset",
+        "",
+        "Generated by `scripts/prepare_qwen_sft_dataset.py`.",
+        "",
+        "Each JSONL row has a `messages` field:",
+        "",
+        "- system: legal clause extraction behavior",
+        "- user: instruction, category, and contract chunk",
+        "- assistant: extracted clause text or `NO_ANSWER`",
+        "",
+        "Use the Qwen tokenizer chat template in training:",
+        "",
+        "```python",
+        "tokenizer.apply_chat_template(example['messages'], tokenize=False)",
+        "```",
+        "",
+    ]
+    for split, count in counts.items():
+        readme_lines.append(f"- `{split}.jsonl`: {count} examples")
+    (out_dir / "README.md").write_text("\n".join(readme_lines) + "\n", encoding="utf-8")
+
+    print(f"Wrote Qwen SFT dataset to: {out_dir}")
+    for split, count in counts.items():
+        print(f"{split}: {count} examples")
+
+
+if __name__ == "__main__":
+    main()
